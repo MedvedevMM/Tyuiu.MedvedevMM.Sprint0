@@ -6,4 +6,7 @@
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.MedvedevMM.Strint0.Task0.V0/Tyuiu.MedvedevMM.Strint0.Task0.V0.vcxproj" Id="7ae40f19-1d2f-4ffb-9173-7934ddf94b1c" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task1.V0/Tyuiu.MedvedevMM.Sprint0.Task1.V0.vcxproj" Id="4c571a09-527a-4b4b-be61-4fc0527d2ca2" />
+  </Folder>
 </Solution>
