@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.MedvedevMM.Strint0.Task0.V0/Tyuiu.MedvedevMM.Strint0.Task0.V0.vcxproj" Id="7ae40f19-1d2f-4ffb-9173-7934ddf94b1c" />
+  </Folder>
+</Solution>
