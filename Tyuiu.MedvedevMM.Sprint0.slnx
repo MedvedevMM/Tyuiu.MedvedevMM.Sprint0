@@ -19,4 +19,9 @@
     <Project Path="Tyuiu.MedvedevMM.Sprint0.Task3.V0.Test/Tyuiu.MedvedevMM.Sprint0.Task3.V0.Test.vcxproj" />
     <Project Path="Tyuiu.MedvedevMM.Sprint0.Task3.V0/Tyuiu.MedvedevMM.Sprint0.Task3.V0.vcxproj" Id="63f81e20-bace-41b5-bf43-443937a46b0f" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task4.V1.Lib/Tyuiu.MedvedevMM.Sprint0.Task4.V1.Lib.vcxproj" Id="00fd1064-ba92-4511-b691-f4034669bfa4" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task4.V1.Test/Tyuiu.MedvedevMM.Sprint0.Task4.V1.Test.vcxproj" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task4.V1/Tyuiu.MedvedevMM.Sprint0.Task4.V1.vcxproj" Id="035889a2-7ac4-461d-84ee-786b94b34a6b" />
+  </Folder>
 </Solution>
