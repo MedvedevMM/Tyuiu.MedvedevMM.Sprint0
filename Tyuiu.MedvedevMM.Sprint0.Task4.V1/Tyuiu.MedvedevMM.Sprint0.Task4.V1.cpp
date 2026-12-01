@@ -9,6 +9,6 @@ int main()
 {
 	ISprint0Task4* date = new Service2();
 	cout << "MedvedevMM\n";
-	cout << "3*(4+1)+2\n";
-	cout << "Result = " << date->Calculate(3, 5, 2);
+	cout << "(6/2*3)/9\n";
+	cout << "Result = " << date->Calculate(3, 3, 9);
 }

@@ -10,6 +10,6 @@ class Service2:public ISprint0Task4
 {
 	virtual int Calculate(int a, int b, int c) override
 	{
-		return a * (b) + c;
+		return (a*b)/c;
 	}
 };
