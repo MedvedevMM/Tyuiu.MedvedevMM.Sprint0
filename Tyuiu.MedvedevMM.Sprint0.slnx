@@ -33,4 +33,13 @@
     <Project Path="Tyuiu.MedvedevMM.Sprint0.Task5.V4.Test/Tyuiu.MedvedevMM.Sprint0.Task5.V4.Test.vcxproj" />
     <Project Path="Tyuiu.MedvedevMM.Sprint0.Task5.V5.Test/Tyuiu.MedvedevMM.Sprint0.Task5.V5.Test.vcxproj" />
   </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V1.Lib/Tyuiu.MedvedevMM.Sprint0.Task6.V1.Lib.vcxproj" Id="e8cfab06-1eb5-4924-af86-54da072a1215" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V1.Test/Tyuiu.MedvedevMM.Sprint0.Task6.V1.Test.vcxproj" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V1/Tyuiu.MedvedevMM.Sprint0.Task6.V1.vcxproj" Id="189cca72-5e14-4715-97fe-87600714d89b" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V2.Test/Tyuiu.MedvedevMM.Sprint0.Task6.V2.Test.vcxproj" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V3.Test/Tyuiu.MedvedevMM.Sprint0.Task6.V3.Test.vcxproj" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V4.Test/Tyuiu.MedvedevMM.Sprint0.Task6.V4.Test.vcxproj" />
+    <Project Path="Tyuiu.MedvedevMM.Sprint0.Task6.V5.Test/Tyuiu.MedvedevMM.Sprint0.Task6.V5.Test.vcxproj" />
+  </Folder>
 </Solution>
